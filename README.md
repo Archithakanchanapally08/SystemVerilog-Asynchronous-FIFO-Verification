@@ -16,7 +16,7 @@ Designed and verified a parameterized asynchronous FIFO using Verilog RTL and Sy
 ## Tools & Technologies
 - **HDL:** Verilog
 - **Verification Language:** SystemVerilog
-- **Simulation Tool:** QuestaSim / ModelSim
+- **Simulation Tool:** QuestaSim / ModelSim and Synopsys
 
 ## Testbench Architecture
 The testbench architecture is available in [`asynch_fifo_tb_arch.pdf`](asynch_fifo_tb_arch.pdf).
